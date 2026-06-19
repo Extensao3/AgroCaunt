@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroCount - Criar Conta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo">AgroCount</a>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-arrow-left"></i> Voltar para o site</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="auth-container">
+    <h2>Criar minha conta</h2>
+    <p class="auth-intro">É grátis e leva menos de 1 minuto</p>
+    <form action="dashboard.html">
+        <div class="form-group">
+            <label for="name"><i class="fas fa-user"></i> Seu nome</label>
+            <input type="text" id="name" placeholder="Ex: João da Silva" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+            <label for="propriedade"><i class="fas fa-tractor"></i> Nome do sítio / fazenda</label>
+            <input type="text" id="propriedade" placeholder="Ex: Fazenda Boa Esperança" required>
+        </div>
+        <div class="form-group">
+            <label for="email"><i class="fas fa-envelope"></i> Seu e-mail</label>
+            <span class="field-help">Vamos usar para você entrar depois</span>
+            <input type="email" id="email" placeholder="seu@email.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+            <label for="password"><i class="fas fa-lock"></i> Crie uma senha</label>
+            <span class="field-help">Anote em um lugar seguro para não esquecer</span>
+            <input type="password" id="password" placeholder="Digite uma senha" autocomplete="new-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-big">
+            <i class="fas fa-circle-check"></i> Criar conta e começar
+        </button>
+    </form>
+    <p class="auth-switch">
+        Já tem conta?
+        <a href="login.html">Entrar</a>
+    </p>
+</div>
+
+</body>
+</html>

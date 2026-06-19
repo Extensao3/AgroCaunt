@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroCount - Minhas Contas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+    <aside class="sidebar">
+        <a href="index.html" class="logo">AgroCount</a>
+        <nav data-tour="menu-lado">
+            <ul class="sidebar-nav">
+                <li><a href="dashboard.html" class="active"><i class="fas fa-house"></i> Início</a></li>
+                <li><a href="novo-lancamento.html"><i class="fas fa-circle-plus"></i> Anotar Conta</a></li>
+                <li><a href="historico.html"><i class="fas fa-list"></i> Minhas Contas</a></li>
+                <li><a href="relatorios.html"><i class="fas fa-file-lines"></i> Relatórios</a></li>
+                <li style="margin-top: 40px;"><a href="index.html"><i class="fas fa-right-from-bracket"></i> Sair</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <!-- Saudação -->
+        <div class="welcome-bar">
+            <div>
+                <h2>Olá, Bruno! 👋</h2>
+                <p class="farm"><i class="fas fa-location-dot"></i> Fazenda Boa Esperança</p>
+            </div>
+            <span class="badge badge-income"><i class="fas fa-seedling"></i> Safra em colheita</span>
+        </div>
+
+        <!-- Ação principal bem destacada -->
+        <a href="novo-lancamento.html" class="btn btn-primary btn-big" data-tour="anotar" style="margin-bottom: 28px;">
+            <i class="fas fa-circle-plus"></i> Anotar uma conta agora
+        </a>
+
+        <!-- Resumo do mês em linguagem simples -->
+        <div class="stats-grid" data-tour="resumo">
+            <div class="stat-card in">
+                <h4><i class="fas fa-arrow-down"></i> Dinheiro que ENTROU</h4>
+                <div class="value">R$ 45.200,00</div>
+                <div class="hint">Vendas deste mês</div>
+            </div>
+            <div class="stat-card out">
+                <h4><i class="fas fa-arrow-up"></i> Dinheiro que SAIU</h4>
+                <div class="value">R$ 12.840,00</div>
+                <div class="hint">Gastos deste mês</div>
+            </div>
+            <div class="stat-card balance">
+                <h4><i class="fas fa-piggy-bank"></i> Sobrou no caixa</h4>
+                <div class="value">R$ 32.360,00</div>
+                <div class="hint"><i class="fas fa-circle-check" style="color: var(--money-in);"></i> Suas contas estão boas</div>
+            </div>
+        </div>
+
+        <!-- Gráfico simples -->
+        <div class="panel" data-tour="grafico">
+            <h3>Como foi cada mês</h3>
+            <div class="chart-container">
+                <div class="chart-bar" style="height: 40%;" data-value="Jan: entrou R$ 8 mil" data-label="Jan"></div>
+                <div class="chart-bar expense" style="height: 60%;" data-value="Fev: saiu R$ 12 mil" data-label="Fev"></div>
+                <div class="chart-bar" style="height: 80%;" data-value="Mar: entrou R$ 20 mil" data-label="Mar"></div>
+                <div class="chart-bar expense" style="height: 50%;" data-value="Abr: saiu R$ 10 mil" data-label="Abr"></div>
+                <div class="chart-bar" style="height: 95%;" data-value="Mai: entrou R$ 25 mil" data-label="Mai"></div>
+                <div class="chart-bar" style="height: 70%;" data-value="Jun: entrou R$ 18 mil" data-label="Jun"></div>
+            </div>
+            <div class="chart-legend">
+                <span><i class="dot in"></i> Dinheiro que entrou</span>
+                <span><i class="dot out"></i> Dinheiro que saiu</span>
+            </div>
+        </div>
+
+        <!-- Avisos -->
+        <div class="panel">
+            <h3>Avisos importantes</h3>
+            <div class="alert alert-warning">
+                <i class="fas fa-triangle-exclamation"></i>
+                <div><strong>Atenção no Trator 02:</strong> o gasto com ele está mais alto que o normal. Vale conferir.</div>
+            </div>
+            <div class="alert alert-info">
+                <i class="fas fa-circle-info"></i>
+                <div><strong>Lembrete:</strong> está na época de anotar a compra de sementes da próxima safra.</div>
+            </div>
+        </div>
+
+        <!-- Últimas contas -->
+        <div class="panel" data-tour="lista">
+            <div class="panel-head">
+                <h3>Últimas contas anotadas</h3>
+                <a href="historico.html" class="btn btn-ghost" style="min-height: 48px; padding: 10px 18px;">Ver todas</a>
+            </div>
+
+            <div class="lancamentos">
+                <div class="lancamento in">
+                    <div class="icon"><i class="fas fa-arrow-down"></i></div>
+                    <div class="info">
+                        <div class="desc">Venda de 100 sacas de milho</div>
+                        <div class="meta">12/06/2024 · Milho Lote 04</div>
+                    </div>
+                    <div class="amount">+ R$ 8.200,00</div>
+                </div>
+
+                <div class="lancamento out">
+                    <div class="icon"><i class="fas fa-seedling"></i></div>
+                    <div class="info">
+                        <div class="desc">Sementes de soja (50 kg)</div>
+                        <div class="meta">10/06/2024 · Soja Safra 25</div>
+                    </div>
+                    <div class="amount">- R$ 3.500,00</div>
+                </div>
+
+                <div class="lancamento out">
+                    <div class="icon"><i class="fas fa-gas-pump"></i></div>
+                    <div class="info">
+                        <div class="desc">Diesel para o trator</div>
+                        <div class="meta">08/06/2024 · Geral</div>
+                    </div>
+                    <div class="amount">- R$ 850,00</div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<!-- Menu de baixo (aparece no celular) -->
+<nav class="bottom-nav" data-tour="menu-baixo">
+    <a href="dashboard.html" class="active"><i class="fas fa-house"></i> Início</a>
+    <a href="historico.html"><i class="fas fa-list"></i> Contas</a>
+    <a href="novo-lancamento.html" class="fab" title="Anotar conta" aria-label="Anotar conta"><i class="fas fa-plus"></i></a>
+    <a href="relatorios.html"><i class="fas fa-file-lines"></i> Relatório</a>
+    <a href="index.html"><i class="fas fa-right-from-bracket"></i> Sair</a>
+</nav>
+
+<script src="tutorial.js"></script>
+
+</body>
+</html>

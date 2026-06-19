@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroCount - Entrar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo">AgroCount</a>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-arrow-left"></i> Voltar para o site</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="auth-container">
+    <h2>Entrar na minha conta</h2>
+    <p class="auth-intro">Digite seus dados para ver suas contas</p>
+    <form action="dashboard.html">
+        <div class="form-group">
+            <label for="email"><i class="fas fa-user"></i> Seu acesso</label>
+            <span class="field-help">Pode ser o e-mail ou o CPF</span>
+            <input type="text" id="email" placeholder="Digite aqui" autocomplete="username" required>
+        </div>
+        <div class="form-group">
+            <label for="password"><i class="fas fa-lock"></i> Sua senha</label>
+            <input type="password" id="password" placeholder="Digite sua senha" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-big">
+            <i class="fas fa-right-to-bracket"></i> Entrar
+        </button>
+    </form>
+    <p class="auth-switch">
+        Ainda não tem conta?<br>
+        <a href="cadastro.html">Criar minha conta grátis</a>
+    </p>
+</div>
+
+</body>
+</html>

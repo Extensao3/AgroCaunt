@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroCount - Minhas Contas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+    <aside class="sidebar">
+        <a href="index.html" class="logo">AgroCount</a>
+        <nav>
+            <ul class="sidebar-nav">
+                <li><a href="dashboard.html"><i class="fas fa-house"></i> Início</a></li>
+                <li><a href="novo-lancamento.html"><i class="fas fa-circle-plus"></i> Anotar Conta</a></li>
+                <li><a href="historico.html" class="active"><i class="fas fa-list"></i> Minhas Contas</a></li>
+                <li><a href="relatorios.html"><i class="fas fa-file-lines"></i> Relatórios</a></li>
+                <li style="margin-top: 40px;"><a href="index.html"><i class="fas fa-right-from-bracket"></i> Sair</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <div class="page-head">
+            <h2>Minhas contas</h2>
+            <p>Tudo o que entrou e saiu na sua propriedade.</p>
+        </div>
+
+        <!-- Filtros grandes -->
+        <div class="panel">
+            <form class="form-grid-3">
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="f-cultura">Plantação</label>
+                    <select id="f-cultura">
+                        <option>Todas as plantações</option>
+                        <option>Milho Safrinha</option>
+                        <option>Soja Verão</option>
+                    </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="f-mes">Mês</label>
+                    <input id="f-mes" type="month" value="2024-06">
+                </div>
+                <div class="form-group" style="margin-bottom: 0; display: flex; align-items: flex-end;">
+                    <button type="submit" class="btn btn-block"><i class="fas fa-magnifying-glass"></i> Procurar</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Resumo do período -->
+        <div class="summary-box">
+            <span><i class="fas fa-arrow-down" style="color: var(--money-in)"></i> Entrou: <span class="in">R$ 8.200,00</span></span>
+            <span><i class="fas fa-arrow-up" style="color: var(--money-out)"></i> Saiu: <span class="out">R$ 5.950,00</span></span>
+            <span><i class="fas fa-piggy-bank"></i> Sobrou: <span class="balance">R$ 2.250,00</span></span>
+        </div>
+
+        <!-- Lista de contas em cartões -->
+        <div class="panel">
+            <div class="lancamentos">
+                <div class="lancamento in">
+                    <div class="icon"><i class="fas fa-arrow-down"></i></div>
+                    <div class="info">
+                        <div class="desc">Venda de milho — Cooperativa Agro</div>
+                        <div class="meta">12/06/2024 · Milho Lote 04 · <span class="status-pago">Recebido</span></div>
+                    </div>
+                    <div class="amount">+ R$ 8.200,00</div>
+                </div>
+
+                <div class="lancamento out">
+                    <div class="icon"><i class="fas fa-seedling"></i></div>
+                    <div class="info">
+                        <div class="desc">Adubo NPK — AgroSementes</div>
+                        <div class="meta">10/06/2024 · Soja Safra 25 · <span class="status-pago">Pago</span></div>
+                    </div>
+                    <div class="amount">- R$ 3.500,00</div>
+                </div>
+
+                <div class="lancamento out">
+                    <div class="icon"><i class="fas fa-gas-pump"></i></div>
+                    <div class="info">
+                        <div class="desc">Diesel S10 — Posto Shell</div>
+                        <div class="meta">08/06/2024 · Geral · <span class="status-pago">Pago</span></div>
+                    </div>
+                    <div class="amount">- R$ 850,00</div>
+                </div>
+
+                <div class="lancamento out">
+                    <div class="icon"><i class="fas fa-person-digging"></i></div>
+                    <div class="info">
+                        <div class="desc">Diárias da colheita — João da Silva</div>
+                        <div class="meta">05/06/2024 · Milho Lote 04 · <span class="status-pendente">A pagar</span></div>
+                    </div>
+                    <div class="amount">- R$ 400,00</div>
+                </div>
+
+                <div class="lancamento out">
+                    <div class="icon"><i class="fas fa-wrench"></i></div>
+                    <div class="info">
+                        <div class="desc">Troca de óleo — Oficina Mecânica</div>
+                        <div class="meta">01/06/2024 · Trator 02 · <span class="status-pago">Pago</span></div>
+                    </div>
+                    <div class="amount">- R$ 1.200,00</div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<nav class="bottom-nav">
+    <a href="dashboard.html"><i class="fas fa-house"></i> Início</a>
+    <a href="historico.html" class="active"><i class="fas fa-list"></i> Contas</a>
+    <a href="novo-lancamento.html" class="fab" title="Anotar conta" aria-label="Anotar conta"><i class="fas fa-plus"></i></a>
+    <a href="relatorios.html"><i class="fas fa-file-lines"></i> Relatório</a>
+    <a href="index.html"><i class="fas fa-right-from-bracket"></i> Sair</a>
+</nav>
+
+</body>
+</html>
